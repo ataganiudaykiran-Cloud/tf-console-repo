@@ -8,6 +8,6 @@ resource "aws_instance" "ec2-tf-console" {
     instance_type = "t3.micro"
 
     tags = {
-        Name = "ec2-tf-consolee"
+        Name = "ec2-tf-consolee" 
     }
 }
